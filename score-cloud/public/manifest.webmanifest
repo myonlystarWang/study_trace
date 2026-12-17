@@ -1,0 +1,17 @@
+{
+  "name": "智学迹 · 成绩追踪",
+  "short_name": "成绩轨迹",
+  "description": "轻量级家庭成绩追踪、排名走势与只读分享",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f5f7",
+  "theme_color": "#0a7aff",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

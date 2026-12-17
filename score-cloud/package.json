@@ -1,0 +1,25 @@
+{
+  "name": "study-trace-score-cloud",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev:web": "vite",
+    "dev:worker": "wrangler dev --local --port 8787",
+    "build": "vite build",
+    "preview": "vite build && wrangler dev --local --port 8787",
+    "db:migrate:local": "wrangler d1 migrations apply study-trace-scores --local",
+    "db:migrate:remote": "wrangler d1 migrations apply study-trace-scores --remote",
+    "deploy": "vite build && wrangler deploy"
+  },
+  "dependencies": {
+    "echarts": "^5.6.0",
+    "vant": "^4.9.16",
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "vite": "^6.0.7",
+    "wrangler": "^4.175.0"
+  }
+}
